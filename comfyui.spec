@@ -36,11 +36,11 @@ Requires:	python%{pyver}dist(requests)
 Requires:	python%{pyver}dist(simpleeval)
 Requires:	python%{pyver}dist(blake3)
 Requires:	python%{pyver}dist(torchsde)
-Requires:	python%{pyver}dist(comfy-aimdo)
-Requires:	python%{pyver}dist(comfy-kitchen)
-Requires:	python%{pyver}dist(comfyui-frontend-package)
-Recommends:	python%{pyver}dist(comfyui-embedded-docs)
-Recommends:	python%{pyver}dist(comfyui-workflow-templates)
+Requires:	python%{pyver}dist(comfy-aimdo) >= 0.6.2
+Requires:	python%{pyver}dist(comfy-kitchen) >= 0.2.45
+Requires:	python%{pyver}dist(comfyui-frontend-package) >= 1.62.3
+Recommends:	python%{pyver}dist(comfyui-embedded-docs) >= 0.5.21
+Recommends:	python%{pyver}dist(comfyui-workflow-templates) >= 0.11.145
 # nodes_glsl.py imports comfy_angle and dlopens EGL/GLESv2.
 Recommends:	python%{pyver}dist(comfy-angle)
 Recommends:	python%{pyver}dist(spandrel)
